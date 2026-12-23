@@ -1,0 +1,10 @@
+{
+  "advertisement": {
+    "rewarded": {
+      "placements": [{ "id": "coin_reward" }]
+    },
+    "interstitial": {
+      "placements": [{ "id": "level_completed" }]
+    }
+  }
+}
